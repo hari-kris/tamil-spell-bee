@@ -1,0 +1,425 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --saffron:    #FF9933;
+  --deep-red:   #B22222;
+  --cream:      #FFF8F0;
+  --gold:       #D4A017;
+  --text-dark:  #2C1A0E;
+  --text-mid:   #5C3D2E;
+  --card-bg:    #FFFFFF;
+  --border:     #F0DCC8;
+  --success:    #2E7D32;
+  --danger:     #C62828;
+  --timer-low:  #E53935;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--cream);
+  color: var(--text-dark);
+  min-height: 100vh;
+}
+
+.tamil {
+  font-family: 'Noto Sans Tamil', sans-serif;
+}
+
+/* ── Navbar / Header ─────────────────────────────────────── */
+.app-header {
+  background: linear-gradient(135deg, var(--deep-red), #8B0000);
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+
+.app-header .logo-text {
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.app-header .logo-sub {
+  color: var(--saffron);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* ── Login page ──────────────────────────────────────────── */
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(160deg, #7B0000 0%, #B22222 40%, #FF9933 100%);
+}
+
+.login-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+.login-card .brand-icon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.login-card .brand-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--deep-red);
+  margin-bottom: 0.25rem;
+}
+
+.login-card .brand-sub {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  color: var(--text-mid);
+  font-size: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.login-card .form-control {
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+  font-size: 0.95rem;
+}
+
+.login-card .form-control:focus {
+  border-color: var(--saffron);
+  box-shadow: 0 0 0 3px rgba(255,153,51,0.2);
+}
+
+.btn-primary-brand {
+  background: linear-gradient(90deg, var(--deep-red), var(--saffron));
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.7rem 2rem;
+  font-size: 1rem;
+  width: 100%;
+  transition: opacity 0.2s;
+}
+
+.btn-primary-brand:hover {
+  opacity: 0.9;
+  color: #fff;
+}
+
+/* ── Topic grid ──────────────────────────────────────────── */
+.page-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--deep-red);
+  margin-bottom: 0.25rem;
+}
+
+.page-sub {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  color: var(--text-mid);
+  font-size: 0.95rem;
+}
+
+.topic-card {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.topic-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(178,34,34,0.15);
+  border-color: var(--saffron);
+  color: inherit;
+}
+
+.topic-card .topic-icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.topic-card .topic-name-ta {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--deep-red);
+  display: block;
+}
+
+.topic-card .topic-name-en {
+  font-size: 0.8rem;
+  color: var(--text-mid);
+  font-weight: 500;
+}
+
+.topic-card .word-count {
+  font-size: 0.75rem;
+  color: #999;
+  margin-top: 0.25rem;
+}
+
+/* ── Practice page ───────────────────────────────────────── */
+.practice-container {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.progress-label {
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  font-weight: 500;
+}
+
+.timer-bar-wrap {
+  background: #F0DCC8;
+  border-radius: 999px;
+  height: 10px;
+  overflow: hidden;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.timer-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--saffron), var(--deep-red));
+  border-radius: 999px;
+  transition: width 1s linear, background 0.5s;
+}
+
+.timer-bar.low {
+  background: var(--timer-low);
+}
+
+.timer-number {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-mid);
+  text-align: right;
+}
+
+.timer-number.low {
+  color: var(--timer-low);
+}
+
+.hint-card {
+  background: #fff;
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  margin: 1.25rem 0;
+}
+
+.hint-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #aaa;
+  margin-bottom: 0.5rem;
+}
+
+.hint-word {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--deep-red);
+}
+
+.answer-input {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 1.5rem;
+  text-align: center;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  width: 100%;
+  background: #fff;
+  color: var(--text-dark);
+  transition: border-color 0.2s;
+}
+
+.answer-input:focus {
+  outline: none;
+  border-color: var(--saffron);
+  box-shadow: 0 0 0 3px rgba(255,153,51,0.2);
+}
+
+.answer-input.correct {
+  border-color: var(--success);
+  background: #E8F5E9;
+}
+
+.answer-input.wrong {
+  border-color: var(--danger);
+  background: #FFEBEE;
+}
+
+.btn-submit {
+  background: linear-gradient(90deg, var(--deep-red), var(--saffron));
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.7rem 2rem;
+  font-size: 1rem;
+  flex: 1;
+  transition: opacity 0.2s;
+}
+
+.btn-submit:hover { opacity: 0.9; }
+.btn-submit:disabled { opacity: 0.5; }
+
+.btn-skip {
+  background: #fff;
+  border: 2px solid var(--border);
+  color: var(--text-mid);
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.btn-skip:hover { border-color: var(--saffron); }
+
+.feedback-banner {
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  display: none;
+  font-family: 'Noto Sans Tamil', sans-serif;
+}
+
+.feedback-banner.correct {
+  background: #E8F5E9;
+  color: var(--success);
+  border: 1.5px solid #A5D6A7;
+}
+
+.feedback-banner.wrong {
+  background: #FFEBEE;
+  color: var(--danger);
+  border: 1.5px solid #EF9A9A;
+}
+
+/* ── Results page ────────────────────────────────────────── */
+.results-container {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.score-circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--deep-red), var(--saffron));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  box-shadow: 0 6px 20px rgba(178,34,34,0.35);
+}
+
+.score-circle .score-num {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+}
+
+.score-circle .score-label {
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.85);
+  font-weight: 500;
+}
+
+.result-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.result-row.correct {
+  background: #E8F5E9;
+  border: 1.5px solid #A5D6A7;
+}
+
+.result-row.wrong {
+  background: #FFEBEE;
+  border: 1.5px solid #EF9A9A;
+}
+
+.result-row.skipped {
+  background: #FFF8E1;
+  border: 1.5px solid #FFE082;
+}
+
+.result-row .hint-col {
+  font-weight: 600;
+  color: var(--text-dark);
+  flex: 1;
+}
+
+.result-row .answer-col {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 1rem;
+  text-align: right;
+}
+
+.result-row .correct-ans {
+  color: var(--success);
+}
+
+.result-row .wrong-ans {
+  color: var(--danger);
+  text-decoration: line-through;
+}
+
+.result-row .correct-word {
+  color: var(--success);
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.85rem;
+  display: block;
+}
+
+.btn-outline-brand {
+  border: 2px solid var(--deep-red);
+  color: var(--deep-red);
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.65rem 1.5rem;
+  background: transparent;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-outline-brand:hover {
+  background: var(--deep-red);
+  color: #fff;
+}
